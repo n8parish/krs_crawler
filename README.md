@@ -18,7 +18,7 @@ install dependencies, run the crawler and inspect the output:
 
        python krs_crawler.py --title 1
 
-   To scrape all titles (the default range covers all 13 titles)::
+   To scrape all titles (the default range covers all 51 titles)::
 
        python krs_crawler.py
 
